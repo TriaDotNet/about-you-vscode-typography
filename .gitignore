@@ -1,0 +1,15 @@
+# Rendered video outputs
+*.mp4
+*.mov
+*.mkv
+
+# Copyrighted audio tracks (provide your own locally under assets/)
+*.mp3
+*.wav
+*.flac
+*.m4a
+
+# Dependencies & OS files
+node_modules/
+.DS_Store
+Thumbs.db
